@@ -18,6 +18,19 @@
     binPath = lib.mkForce "/run/current-system/sw/bin/start-hyprland";
   };
 
+  systemd.user.units = let
+    keepSessionAliveOnSwitch = {
+      overrideStrategy = "asDropin";
+      text = ''
+        [Service]
+        X-RestartIfChanged=false
+      '';
+    };
+  in {
+    "wayland-wm@.service" = keepSessionAliveOnSwitch;
+    "wayland-session-bindpid@.service" = keepSessionAliveOnSwitch;
+  };
+
   security.pam.services.hyprlock = {
     fprintAuth = true;
     # Don't use fprintAuth - it doesn't work correctly with the default stack
