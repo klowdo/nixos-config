@@ -160,6 +160,10 @@ in {
             command = "${pkgs.kanzo}/bin/kanzo";
             args = ["mcp"];
           };
+          home-assistant = {
+            type = "http";
+            url = "https://assistant.home.flixen.se/api/mcp";
+          };
         };
 
         # Settings reference: https://code.claude.com/docs/en/settings
