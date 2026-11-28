@@ -176,6 +176,13 @@
     };
     sync = {
       syncthing.enable = true;
+      git-sync = {
+        enable = true;
+        repositories.docs = {
+          path = "/home/klowdo/docs";
+          uri = "git@github.com:klowdo/docs.git";
+        };
+      };
     };
   };
 
