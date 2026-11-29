@@ -98,7 +98,7 @@ Identity options:
 
 - **NixOS 26.05** stable with unstable overlay
 - **Home Manager** for user environment
-- **Hyprland** Wayland compositor with HyprPanel
+- **Hyprland** Wayland compositor with Caelestia Shell
 - **SOPS-nix** for secrets management (with YubiKey and TPM 2.0 support via age plugins)
 - **Disko** for declarative disk partitioning
 - **Stylix + Catppuccin** theming

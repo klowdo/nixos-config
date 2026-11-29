@@ -74,8 +74,6 @@
         enableHyprlandSupport = true;
       };
       bar = {
-        # hyprpanel.enable = true;
-        # ashell.enable = true;
         caelestia = {
           enable = true;
           useSessionMenu = true;

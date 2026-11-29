@@ -6,7 +6,6 @@
     # Also see the 'unstable-packages' overlay at 'overlays/default.nix'.
     # 7-day cooldown releases from FlakeHub: https://determinate.systems/blog/nixpkgs-cooldown/
     nixpkgs.url = "https://flakehub.com/f/DeterminateSystems/nixpkgs-26.05-chilled/0.1.tar.gz";
-    nixpkgs-stable.url = "https://flakehub.com/f/DeterminateSystems/nixpkgs-26.05-chilled/0.1.tar.gz";
     nixpkgs-unstable.url = "https://flakehub.com/f/DeterminateSystems/nixpkgs-weekly/0.1.tar.gz";
     # Bleeding-edge, non-cooldown unstable. Exposed as 'pkgs.unsafe.<name>'.
     nixpkgs-unsafe.url = "github:nixos/nixpkgs/nixos-unstable";
@@ -23,16 +22,6 @@
     # Disko - Declarative disk partitioning
     disko = {
       url = "github:nix-community/disko";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    hyprpanel = {
-      url = "github:Jas-SinghFSU/HyprPanel";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    ashell = {
-      url = "github:MalpenZibo/ashell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

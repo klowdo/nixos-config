@@ -54,7 +54,7 @@ Home Manager configuration is organized into feature modules under `home/feature
 | Category | Contents |
 |----------|----------|
 | `cli` | Terminal tools -- kitty, zsh, tmux, fzf, yazi |
-| `desktop` | Hyprland, HyprPanel, screen locking, notifications |
+| `desktop` | Hyprland, Caelestia Shell, screen locking, notifications |
 | `development` | .NET, Rider, LibreOffice |
 | `media` | Spotify (Spicetify), Zathura |
 | `communication` | Discord, Zoom |
