@@ -10,13 +10,13 @@ import 'just/pass.just'
 list:
   @just --list
 
-# Run ci using pre-commit
+# Run ci using prek
 ci:
-  pre-commit run
+  prek run
 
-# Run ci for all files using pre-commit
+# Run ci for all files using prek
 ci-all:
-  pre-commit run --all-files
+  prek run --all-files
 
 # Run `git add .` and `./scripts/build.sh`
 build:
