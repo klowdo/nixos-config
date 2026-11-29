@@ -23,11 +23,6 @@ jobs:
 
       - uses: DeterminateSystems/nix-installer-action@v23
 
-      # Disabled: GitHub-only cache, not available locally
-      # - uses: DeterminateSystems/magic-nix-cache-action@v31
-      #   with:
-      #     use-flakehub: false
-
       - uses: cachix/cachix-action@v17
         with:
           name: klowdo
