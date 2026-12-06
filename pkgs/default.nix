@@ -36,5 +36,7 @@
   terminal-browser = pkgs.callPackage ./herdr/terminal-browser {};
   shepherdr = pkgs.callPackage ./herdr/shepherdr {inherit (pkgs.unstable) bun agent-browser;};
   herdr-worktrunk = pkgs.callPackage ./herdr/herdr-worktrunk {};
+  herdr-app = pkgs.callPackage ./herdr/herdr-app {};
+  rex-server = pkgs.callPackage ./rex-server {};
   # zsh-term-title = pkgs.callPackage ./zsh-term-title { };
 }

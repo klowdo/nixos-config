@@ -90,6 +90,9 @@ in {
   config = mkIf cfg.enable {
     home.packages = [
       pkgs.unstable.herdr
+      pkgs.unstable.herdr-core
+      pkgs.herdr-app
+      pkgs.rex-server
       (pkgs.runCommand "herdr-plugin-bins" {} "mkdir -p $out/bin && ln -s ${pkgs.herdr-sesh}/bin/* ${pkgs.terminal-browser}/bin/*  $out/bin")
     ];
     xdg = {
