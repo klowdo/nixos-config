@@ -19,6 +19,7 @@ in {
       default = null;
       description = "MTU for rootless docker networking (null = auto)";
     };
+    sandbox = mkEnableOption "Docker Sandboxes (sbx) microVM agent sandboxes";
     stopContainersOnBoot = mkOption {
       type = types.bool;
       default = true;
@@ -126,10 +127,12 @@ in {
       };
     };
 
-    environment.systemPackages = with pkgs; [
-      lazydocker
-      unstable.dive
-      fuse-overlayfs
-    ];
+    environment.systemPackages = with pkgs;
+      [
+        lazydocker
+        unstable.dive
+        fuse-overlayfs
+      ]
+      ++ optional cfg.sandbox unstable.docker-sbx;
   };
 }

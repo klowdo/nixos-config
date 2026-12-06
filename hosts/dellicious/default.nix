@@ -82,6 +82,7 @@
     docker = {
       enable = true;
       usePasta = true;
+      sandbox = true;
     };
     virtualization.enable = true;
     onepassword.enable = true;
