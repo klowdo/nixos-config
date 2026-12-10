@@ -5,11 +5,11 @@
   appimageTools,
 }: let
   pname = "numara-calculator";
-  version = "7.6.3";
+  version = "8.2.1";
 
   src = fetchurl {
     url = "https://github.com/bornova/numara-calculator/releases/download/v${version}/Numara-${version}-x86_64.AppImage";
-    sha256 = "sha256-/YU8TJp9ocfyEViJ9zQdQBoNEIh3YJ9ltrAavwVqkCI=";
+    sha256 = "sha256-kUsVDJbOOaSf3+4RtTR7YqUWl4xHBZUpTMTuP9ZZKVI=";
   };
 
   appimageContents = appimageTools.extractType2 {
