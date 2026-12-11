@@ -6,7 +6,7 @@
 }:
 python3Packages.buildPythonApplication rec {
   pname = "freecad-mcp";
-  version = "0.1.32";
+  version = "0.1.33";
   pyproject = true;
 
   src = fetchFromGitHub {
