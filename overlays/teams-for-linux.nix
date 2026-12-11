@@ -1,23 +1,23 @@
 # nix-update: teams-for-linux
 final: prev: {
   teams-for-linux = prev.teams-for-linux.overrideAttrs (old: {
-    version = "2.32.1";
+    version = "2.34.0";
 
     src = prev.fetchFromGitHub {
       owner = "IsmaelMartinez";
       repo = "teams-for-linux";
-      rev = "v2.32.1";
-      hash = "sha256-9Fv17P8lObmD21f/1ddAHVEh6jWW80kq3O21HiHSq1Q=";
+      rev = "v2.34.0";
+      hash = "sha256-TMFF2KjgLEA1BL8u2xfZiZZa/RwRZCoueDmK73wx1co=";
     };
 
     npmDeps = prev.fetchNpmDeps {
       src = prev.fetchFromGitHub {
         owner = "IsmaelMartinez";
         repo = "teams-for-linux";
-        rev = "v2.32.1";
-        hash = "sha256-9Fv17P8lObmD21f/1ddAHVEh6jWW80kq3O21HiHSq1Q=";
+        rev = "v2.34.0";
+        hash = "sha256-TMFF2KjgLEA1BL8u2xfZiZZa/RwRZCoueDmK73wx1co=";
       };
-      hash = "sha256-sf6Yc4pgbXZQaEitEUb2i6x+ANWqoU7polPHIcBc29E=";
+      hash = "sha256-53EDFNBzQwrxHzLzRgxeTpGMDIci7l3nWh8snB7ESLI=";
     };
   });
 }
