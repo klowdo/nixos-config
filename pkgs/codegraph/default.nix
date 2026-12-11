@@ -7,16 +7,16 @@
 }:
 buildNpmPackage rec {
   pname = "codegraph";
-  version = "1.6.4";
+  version = "1.6.7";
 
   src = fetchFromGitHub {
     owner = "colbymchenry";
     repo = "codegraph";
     tag = "v${version}";
-    hash = "sha256-V0Q/tivtO64vYkFOeWFXu1gGZCIAAtiT1Htz5xNkFns=";
+    hash = "sha256-5F5H2RlEI7uf7ZEXG1woxoRGTSBwL7gIP3tvUdeTuAI=";
   };
 
-  npmDepsHash = "sha256-8Jj2u885Qsv/FOwxJbIovFWcMVkOQl2ata+CN1qs/m4=";
+  npmDepsHash = "sha256-Y2t+Ayb4Hc3CqaxKwY9a8y2DxG44ThaYhX/XfKLAabo=";
 
   nativeBuildInputs = [typescript];
 
