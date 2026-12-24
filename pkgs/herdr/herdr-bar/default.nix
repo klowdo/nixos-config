@@ -6,16 +6,16 @@
 }:
 rustPlatform.buildRustPackage rec {
   pname = "herdr-bar";
-  version = "0.14.0";
+  version = "0.15.0";
 
   src = fetchFromGitHub {
     owner = "jeffarese";
     repo = "herdr-bar";
     rev = "v${version}";
-    hash = "sha256-7ybX/DwOZkI7yr0U6fszlerx5/96mGO9DtLXoA4DuHs=";
+    hash = "sha256-nvObiyGrXS0PLbBVb9W+7k7EUsykoXr8vGEyOSl7ZhY=";
   };
 
-  cargoHash = "sha256-6aTRYRoG2bkVZiMmGWQoBEmimMUIzQGd/eeSjqboLEw=";
+  cargoHash = "sha256-MjqaYya7V+yzhHaLv/qUqgbC+C5BR2tR/Q+KKgQLvJM=";
 
   doCheck = false;
 
