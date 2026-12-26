@@ -6,16 +6,16 @@
 }:
 buildGoModule rec {
   pname = "hyprmoncfg";
-  version = "1.31.0";
+  version = "1.31.1";
 
   src = fetchFromGitHub {
     owner = "crmne";
     repo = "hyprmoncfg";
     tag = "v${version}";
-    hash = "sha256-0eGd660eGV0iWoNUuxKFI7eCgXkxsGjsyjuAlTUq9DQ=";
+    hash = "sha256-Iv3P3xr4Kf98QOCLDAmnS71ipa6D/UcUpEN2URjacZU=";
   };
 
-  vendorHash = "sha256-kI89KDn0R/ICFvf560+cA2v7eYPIjgiU5dn6HOQPXCg=";
+  vendorHash = "sha256-KE1dQBcO6nzmvy91RsDdxD5cSNrAOF3xxF1F46Kubfs=";
 
   subPackages = [
     "cmd/hyprmoncfg"
