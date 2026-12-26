@@ -8,13 +8,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "shepherdr";
-  version = "3.2.33";
+  version = "3.2.34";
 
   src = fetchFromGitHub {
     owner = "eliasstravik";
     repo = "shepherdr";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-t5nVFueCTdceXyT5PGQgDXBsSKut5LSC86ENEpLnpOQ=";
+    hash = "sha256-CCn6J35/U5MBlXji05dU4TghYIqzHEhpcT9KYssbXfY=";
   };
 
   node_modules = stdenvNoCC.mkDerivation {
